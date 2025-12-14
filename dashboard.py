@@ -30,22 +30,22 @@ def show_dashboard(uid=None):
     st.title("📡 Radar PDW De-Interleaving Application")
 
     # ---------------- PROJECT STATUS & CREDITS ----------------
-    st.markdown("### 📌 Project Status")
+    st.markdown("###  Project Status")
     st.info(
         """
         **This project is under development**  
         **Under the guidance of:** Sunil Kumar Sir, Sc ‘F’  
 
         **Done by:**  
-        • Sanjay Nalamasa  
-        • Krithika Palladhi
+        • Krithika Paladhi 
+        • Sanjay Nalamasa
         """
     )
 
     st.divider()
 
     # ---------------- PROJECT OVERVIEW ----------------
-    st.markdown("### 🧠 Project Overview")
+    st.markdown("###  Project Overview")
     st.write(
         """
         This project simulates the working of a real **Electronic Warfare (EW) system**.
@@ -62,7 +62,7 @@ def show_dashboard(uid=None):
     st.divider()
 
     # ---------------- APPLICATION FLOW ----------------
-    st.markdown("### 🔄 Overall Application Flow")
+    st.markdown("###  Overall Application Flow")
     st.code(
         """
         Login
@@ -78,7 +78,7 @@ def show_dashboard(uid=None):
     st.divider()
 
     # ---------------- SIMULATION PHASE ----------------
-    st.markdown("### 🧪 Simulation Phase – PDW Generation")
+    st.markdown("###  Simulation Phase – PDW Generation")
     st.write(
         """
         The simulation phase replaces real radar hardware.  
@@ -128,7 +128,7 @@ def show_dashboard(uid=None):
     st.divider()
 
     # ---------------- DE-INTERLEAVING PHASE ----------------
-    st.markdown("### 🧩 De-Interleaving Phase")
+    st.markdown("###  De-Interleaving Phase")
     st.write(
         """
         In this phase, **unsupervised clustering algorithms** are applied
@@ -146,7 +146,7 @@ def show_dashboard(uid=None):
     st.divider()
 
     # ---------------- OUTPUT SECTION ----------------
-    st.markdown("### 📤 Output")
+    st.markdown("###  Output")
     st.write(
         """
         - Clustered PDWs  
@@ -159,7 +159,7 @@ def show_dashboard(uid=None):
     st.divider()
 
     # ---------------- ONE-LINE SUMMARY ----------------
-    st.markdown("### 📝 One-Line Summary")
+    st.markdown("###  One-Line Summary")
     st.success(
         "The application allows a user to simulate a radar environment, generate realistic "
         "interleaved PDW data, and automatically de-interleave it into individual emitters "
